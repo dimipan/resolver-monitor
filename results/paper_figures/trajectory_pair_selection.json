@@ -1,0 +1,29 @@
+{
+  "seed": 0,
+  "source": "runs/seed_0",
+  "examples": [
+    {
+      "mode": "probe_dim",
+      "episode": 285,
+      "local_start": 25,
+      "local_end": 66,
+      "duration": 41,
+      "eligible_segments": 10,
+      "selection": "longest eligible segment; test episodes, q in {0.75,0.85}, fixed min length; no monitor-output filtering",
+      "episode_id": "test_000285",
+      "q": 0.75
+    },
+    {
+      "mode": "wander_elim",
+      "episode": 399,
+      "local_start": 21,
+      "local_end": 51,
+      "duration": 30,
+      "eligible_segments": 16,
+      "selection": "longest eligible segment; test episodes, q in {0.75,0.85}, fixed min length; no monitor-output filtering",
+      "episode_id": "test_000399",
+      "q": 0.75
+    }
+  ],
+  "notes": "illustrative cases chosen by a fixed rule, not performance estimates"
+}

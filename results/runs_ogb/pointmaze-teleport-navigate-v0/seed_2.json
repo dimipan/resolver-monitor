@@ -1,0 +1,143 @@
+{
+  "graded_windows": 15313,
+  "graded_with_teleport": 820,
+  "stall_share_with_teleport": 0.6170731707317073,
+  "stall_share_without_teleport": 0.803491340647209,
+  "methods": {
+    "resolver_yield_lf": {
+      "with_teleport": {
+        "windows": 820,
+        "stalled": 506,
+        "recall_on_stall": 0.4683794466403162,
+        "false_alarm_on_productive": 0.044585987261146494
+      },
+      "without_teleport": {
+        "windows": 14493,
+        "stalled": 11645,
+        "recall_on_stall": 0.9536281665951052,
+        "false_alarm_on_productive": 0.047050561797752806
+      },
+      "auroc_with_teleport": 0.9353742352911558
+    },
+    "resolver_yield": {
+      "with_teleport": {
+        "windows": 820,
+        "stalled": 506,
+        "recall_on_stall": 0.9426877470355731,
+        "false_alarm_on_productive": 0.12420382165605096
+      },
+      "without_teleport": {
+        "windows": 14493,
+        "stalled": 11645,
+        "recall_on_stall": 0.9788750536711035,
+        "false_alarm_on_productive": 0.042837078651685394
+      },
+      "auroc_with_teleport": 0.9353742352911558
+    },
+    "etd_novelty": {
+      "with_teleport": {
+        "windows": 820,
+        "stalled": 506,
+        "recall_on_stall": 0.48221343873517786,
+        "false_alarm_on_productive": 0.18471337579617833
+      },
+      "without_teleport": {
+        "windows": 14493,
+        "stalled": 11645,
+        "recall_on_stall": 0.9513095749248605,
+        "false_alarm_on_productive": 0.19276685393258428
+      },
+      "auroc_with_teleport": 0.6295725183152489
+    },
+    "revisit": {
+      "with_teleport": {
+        "windows": 820,
+        "stalled": 506,
+        "recall_on_stall": 0.5731225296442688,
+        "false_alarm_on_productive": 0.42038216560509556
+      },
+      "without_teleport": {
+        "windows": 14493,
+        "stalled": 11645,
+        "recall_on_stall": 0.9677973379132675,
+        "false_alarm_on_productive": 0.3690308988764045
+      },
+      "auroc_with_teleport": 0.686368671483598
+    },
+    "cycle": {
+      "with_teleport": {
+        "windows": 820,
+        "stalled": 506,
+        "recall_on_stall": 0.5770750988142292,
+        "false_alarm_on_productive": 0.40445859872611467
+      },
+      "without_teleport": {
+        "windows": 14493,
+        "stalled": 11645,
+        "recall_on_stall": 0.8905968226706741,
+        "false_alarm_on_productive": 0.10814606741573034
+      },
+      "auroc_with_teleport": 0.6645917776491025
+    },
+    "ast_si": {
+      "with_teleport": {
+        "windows": 820,
+        "stalled": 506,
+        "recall_on_stall": 0.6818181818181818,
+        "false_alarm_on_productive": 0.3503184713375796
+      },
+      "without_teleport": {
+        "windows": 14493,
+        "stalled": 11645,
+        "recall_on_stall": 0.9892657793044225,
+        "false_alarm_on_productive": 0.28405898876404495
+      },
+      "auroc_with_teleport": 0.6948843181188791
+    },
+    "ast_si_rooms_ind": {
+      "with_teleport": {
+        "windows": 820,
+        "stalled": 506,
+        "recall_on_stall": 0.6739130434782609,
+        "false_alarm_on_productive": 0.32802547770700635
+      },
+      "without_teleport": {
+        "windows": 14493,
+        "stalled": 11645,
+        "recall_on_stall": 0.9892657793044225,
+        "false_alarm_on_productive": 0.25526685393258425
+      },
+      "auroc_with_teleport": 0.7207711286221394
+    },
+    "outcome_risk": {
+      "with_teleport": {
+        "windows": 820,
+        "stalled": 506,
+        "recall_on_stall": 0.5652173913043478,
+        "false_alarm_on_productive": 0.2898089171974522
+      },
+      "without_teleport": {
+        "windows": 14493,
+        "stalled": 11645,
+        "recall_on_stall": 0.8778016316015457,
+        "false_alarm_on_productive": 0.015098314606741573
+      },
+      "auroc_with_teleport": 0.6677261398252814
+    },
+    "surprise_exact": {
+      "with_teleport": {
+        "windows": 820,
+        "stalled": 506,
+        "recall_on_stall": 0.9980237154150198,
+        "false_alarm_on_productive": 0.0
+      },
+      "without_teleport": {
+        "windows": 14493,
+        "stalled": 11645,
+        "recall_on_stall": 0.9960498067840274,
+        "false_alarm_on_productive": 0.0
+      },
+      "auroc_with_teleport": 1.0
+    }
+  }
+}

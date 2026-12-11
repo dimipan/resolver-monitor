@@ -1,0 +1,18 @@
+{
+  "revisit": 0.5833333333333334,
+  "cycle": 0.33333333333333337,
+  "etd_novelty": -0.38353074093659717,
+  "ast_si": 0.8855862086840413,
+  "ast_si_rooms_ind": 0.8747521210918876,
+  "outcome_risk": 0.054774891980084034,
+  "prover_adv_learned": -0.08420423597097398,
+  "surprise_exact": -0.014546278600259943,
+  "ton_exact": -0.014856508143907377,
+  "ton_learned": -0.32777325416081016,
+  "entropy_drop_exact": -0.0695540885642717,
+  "entropy_drop_learned": -0.12565192438970083,
+  "resolver_yield_allz": -0.16926237985507778,
+  "resolver_yield_ungated": -0.1423770420163332,
+  "resolver_yield": -0.13999329288237444,
+  "resolver_yield_lf": -0.024470750940700725
+}

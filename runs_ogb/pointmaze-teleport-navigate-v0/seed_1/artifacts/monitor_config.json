@@ -1,0 +1,97 @@
+{
+  "gate_entropy_bits": 0.5,
+  "gates": {
+    "resolver.pt": {
+      "supervised": 0.5,
+      "labelfree": 0.0
+    }
+  },
+  "labelfree": {
+    "resolver.pt": {
+      "gate": 0.0,
+      "tau": 0.010922450012230911,
+      "no_reading_windows": 15032,
+      "gate_table": {
+        "0.0": {
+          "steps": 0,
+          "accuracy": null
+        },
+        "0.02": {
+          "steps": 6255,
+          "accuracy": 0.9860911270983214
+        }
+      },
+      "accuracy_target": 0.99,
+      "quantile": 0.95
+    }
+  },
+  "gate_selection": "supervised: F1 on all validation windows under the deployment protocol",
+  "gate_validation": {
+    "resolver.pt": {
+      "0.0": {
+        "threshold": -0.06477109675580113,
+        "f1_graded": 0.983259062989281,
+        "auroc_all_windows": 0.8099656339277288,
+        "f1_all_windows": 0.75269676388334
+      },
+      "0.02": {
+        "threshold": -0.06544101046945731,
+        "f1_graded": 0.9809148010951844,
+        "auroc_all_windows": 0.9528171507775935,
+        "f1_all_windows": 0.889318828940644
+      },
+      "0.05": {
+        "threshold": -0.0656539411037329,
+        "f1_graded": 0.9807142569553489,
+        "auroc_all_windows": 0.9824400851970659,
+        "f1_all_windows": 0.9325064124650664
+      },
+      "0.1": {
+        "threshold": -0.061069907164579294,
+        "f1_graded": 0.9817873440213222,
+        "auroc_all_windows": 0.9913695763022099,
+        "f1_all_windows": 0.9555476948473057
+      },
+      "0.2": {
+        "threshold": -0.06262230555500325,
+        "f1_graded": 0.9813689752936412,
+        "auroc_all_windows": 0.9934139002538375,
+        "f1_all_windows": 0.9659929035601802
+      },
+      "0.3": {
+        "threshold": -0.06080567269555104,
+        "f1_graded": 0.981437101425728,
+        "auroc_all_windows": 0.9933156825559392,
+        "f1_all_windows": 0.9685721157700633
+      },
+      "0.5": {
+        "threshold": -0.0684879859231614,
+        "f1_graded": 0.9805419019376853,
+        "auroc_all_windows": 0.992984987044208,
+        "f1_all_windows": 0.9700988666505908
+      },
+      "0.75": {
+        "threshold": -0.06286384481846595,
+        "f1_graded": 0.9739322895319289,
+        "auroc_all_windows": 0.9905458959893166,
+        "f1_all_windows": 0.966052770663089
+      },
+      "1.0": {
+        "threshold": -1000.0352620877953,
+        "f1_graded": 0.9465483995372156,
+        "auroc_all_windows": 0.9768435758526122,
+        "f1_all_windows": 0.734344612991054
+      }
+    }
+  },
+  "reveal": {
+    "rule": "pickup",
+    "train_used": 1301,
+    "train_total": 2550,
+    "val_used": 215,
+    "val_total": 450,
+    "train_share_pickup": 0.5101960784313726,
+    "train_share_evidence": 0.7407843137254903
+  },
+  "note": "gated resolvers alarm only while the key is not held and resolver entropy > their gate"
+}
